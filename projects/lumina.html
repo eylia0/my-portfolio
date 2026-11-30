@@ -13,7 +13,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lumina Challenge — Seat of Collaboration</title>
-  <link rel="stylesheet" href="../css/style.css?v=20261124c" />
+  <link rel="stylesheet" href="../css/style.css?v=20261130a" />
 </head>
 
 <body>
@@ -231,12 +231,18 @@
         </p>
       </section>
 
-      <!-- BACK LINK -->
-      <div class="more">
-        <a class="more__link" href="../projects.html">
-          Back to projects <span aria-hidden="true">→</span>
+      <!-- NEXT PROJECT -->
+      <nav class="next" aria-label="Next project">
+        <a class="next__card" href="sidekick.html">
+          <div class="next__text">
+            <span class="next__label">Next project</span>
+            <span class="next__name">SideKick</span>
+            <span class="next__line">A wearable for tradies, built as a working 1:1 prototype.</span>
+          </div>
+          <div class="next__media next__media--closed"><span class="nda__lock">Confidential</span></div>
         </a>
-      </div>
+        <a class="more__link" href="../index.html#work">All projects</a>
+      </nav>
 
     </div>
   </main>
@@ -256,5 +262,12 @@
   </script>
   <script type="module" src="../js/lumina3d.js"></script>
   
+  <script>
+    (function(){
+      var c=document.querySelector('.next__card');
+      if(!c||!matchMedia('(pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});
+    })();
+  </script>
 </body>
 </html>
