@@ -1620,4 +1620,4 @@ ol.process span::before{ content: counter(step, decimal-leading-zero) "  "; colo
 @media (max-width: 560px){ .wgrid{ grid-template-columns: 1fr; } .wcard{ aspect-ratio: 4 / 4.4; } }
 
 /* Next project button at the end of each project page */
-.more--next{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+.more--next{ display:flex; justify-content:space-between; align-items:center; gap:16px; width:100%; align-self:stretch; grid-column: 1 / -1; }
