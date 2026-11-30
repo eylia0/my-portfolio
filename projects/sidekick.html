@@ -77,18 +77,11 @@
         </div>
       </div>
 
-      <!-- NEXT PROJECT -->
-      <nav class="next" aria-label="Next project">
-        <a class="next__card" href="rolono.html">
-          <div class="next__text">
-            <span class="next__label">Next project</span>
-            <span class="next__name">Rolo’no</span>
-            <span class="next__line">A leather tool apron that rolls up into its own pouch.</span>
-          </div>
-          <div class="next__media"><img src="../images/rolono/hero.jpg" alt="" style="object-position: 40% 70%;" loading="lazy" /></div>
-        </a>
-        <a class="more__link" href="../index.html#work">All projects</a>
-      </nav>
+      <!-- BACK LINK + NEXT PROJECT -->
+      <div class="more more--next">
+        <a class="more__link" href="../projects.html">Back to projects <span aria-hidden="true">→</span></a>
+        <a class="cta cta--primary" href="rolono.html">Next project <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </main>
 
@@ -103,12 +96,5 @@
 
   <script src="../js/script.js"></script>
   
-  <script>
-    (function(){
-      var c=document.querySelector('.next__card');
-      if(!c||!matchMedia('(pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});
-    })();
-  </script>
 </body>
 </html>
